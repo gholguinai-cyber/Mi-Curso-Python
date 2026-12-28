@@ -7,6 +7,7 @@ de la Especialización en IA y Machine Learning de Equality Academy.
 - Condicionales y bucles
 - Listas, diccionarios y funciones
 - Primeros pasos con datos en Python
+- Resultados práctica de mi primer Laboratorio 1.1
 
 ## Contenido
 - **Modulo-1**: ejercicios de fundamentos
